@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Santi/Downloads/pablo/ecosistema_evolutivo_bot_2/simuladores/**)",
+      "Bash(python -m py_compile dep_herramientas/calculadoras_indicadores.py simuladores/Simon_Sentinel_Elliott.py simuladores/Simon_Sentinel_Gold_MTF.py simuladores/Simon_Sentinel_Gold_MTF2.py simuladores/simulador_maestro_cazador.py simuladores/simulador_master_cazador.py)",
+      "Bash(python -m py_compile dep_analisis/monitor_mercado.py dep_herramientas/calculadoras_indicadores.py simuladores/Simon_Sentinel_Elliott.py simuladores/Simon_Sentinel_Gold_MTF.py simuladores/Simon_Sentinel_Gold_MTF2.py simuladores/simulador_maestro_cazador.py simuladores/simulador_master_cazador.py main_orquestador.py)",
+      "Bash(mkdir -p ia_local/1_feature_factory ia_local/2_models ia_local/3_environment ia_local/4_memory ia_local/5_training ia_local/6_inference ia_local/7_validation ia_local/8_monitoring)",
+      "Bash(touch ia_local/__init__.py ia_local/1_feature_factory/__init__.py ia_local/2_models/__init__.py ia_local/3_environment/__init__.py ia_local/4_memory/__init__.py ia_local/5_training/__init__.py ia_local/6_inference/__init__.py ia_local/7_validation/__init__.py ia_local/8_monitoring/__init__.py)",
+      "Bash(python -c ':*)",
+      "Bash(python -c \"import torch; print\\(torch.__version__\\)\")",
+      "Bash(python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu --quiet)",
+      "Bash(python -W error::DeprecationWarning -c ':*)",
+      "Bash(python diagnostico_sistema.py)",
+      "Bash(python -X utf8 diagnostico_sistema.py)",
+      "Bash(dir \"C:\\\\Users\\\\Santi\\\\Downloads\\\\pablo\\\\ecosistema_evolutivo_bot_2\\\\diagnostico_sistema.py\")",
+      "Bash(dir \"C:\\\\Users\\\\Santi\\\\Downloads\\\\pablo\\\\ecosistema_evolutivo_bot_2\\\\\" 2>&1 | head -20)",
+      "Bash(python -m ecosistema_v2.tests.test_all_v2)",
+      "Bash(python -c \"import binance; print\\(binance.__file__\\)\")",
+      "Bash(python3 -c \"import binance; print\\(binance.__file__\\)\")",
+      "Bash(python -c \"import py_compile; py_compile.compile\\('main_orquestador.py', doraise=True\\); print\\('OK: main_orquestador.py'\\)\")",
+      "Bash(python -X utf8 -c ':*)",
+      "Bash(python -X utf8 -c \"from dep_herramientas.gestor_simbolos import GestorSimbolos; gs = GestorSimbolos\\(\\); print\\('GestorSimbolos OK. Simbolo actual:', gs.simbolo\\)\")",
+      "Bash(python -X utf8 -c \"from dep_herramientas.descargador_historico import resamplear_desde_1m; print\\('descargador_historico OK'\\)\")",
+      "Bash(python -X utf8 -c \"import ia_local.config as c; print\\('SYMBOL:', c.SYMBOL\\); print\\('DATA_PATH:', c.DATA_PATH\\); print\\('ONNX_MODEL_PATH:', c.ONNX_MODEL_PATH\\)\")",
+      "Bash(python -X utf8 activar_simbolo.py --estado)",
+      "Bash(python -X utf8 activar_simbolo.py XRPUSDT)",
+      "Bash(python -X utf8 activar_simbolo.py AAVEUSDT)",
+      "Bash(python -X utf8 arrancar_ecosistema.py --dry-run --forzar-entrenamiento)",
+      "Bash(python -X utf8 arrancar_ecosistema.py --dry-run --solo-bot)"
+    ]
+  }
+}

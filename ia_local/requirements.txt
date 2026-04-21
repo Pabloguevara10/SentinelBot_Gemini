@@ -1,0 +1,36 @@
+# =============================================================================
+# DEPENDENCIAS DEL MODULO ia_local/
+# Instalar con: pip install -r ia_local/requirements.txt
+#
+# NOTA PYTORCH:
+#   CPU (cualquier maquina):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+#   GPU NVIDIA (recomendado para entrenamiento):
+#     pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# =============================================================================
+
+# IA y Aprendizaje por Refuerzo
+torch>=2.7.1
+gymnasium>=1.2.0
+stable-baselines3>=2.8.0
+
+# Inferencia y exportacion de modelos
+onnxruntime>=1.24.0
+
+# Servidor de inferencia
+fastapi>=0.135.0
+uvicorn>=0.35.0
+
+# Tracking de experimentos (100% local)
+mlflow>=3.0.0
+
+# Indicadores tecnicos (ya usado por el bot)
+pandas_ta>=0.3.14
+
+# Numerica y datos (ya instalados)
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Exportacion ONNX desde PyTorch
+onnx>=1.17.0

@@ -1,0 +1,19 @@
+2026-04-19 04:41:54 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-19 04:41:54 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-19 04:41:57 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:41:57 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:41:57 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Pausa automática por fin de semana.
+2026-04-19 04:41:57 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-19 04:44:44 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-19 04:44:44 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-19 04:44:48 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:44:48 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:44:48 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Pausa automática por fin de semana.
+2026-04-19 04:44:48 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-19 04:51:00 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-19 04:51:00 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-19 04:51:03 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:51:03 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-19 04:51:03 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Pausa automática por fin de semana.
+2026-04-19 04:51:03 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-20 00:00:02 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Reanudación automática, apertura de mercado.

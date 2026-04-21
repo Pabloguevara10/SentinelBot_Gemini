@@ -1,0 +1,33 @@
+# Credenciales — NUNCA versionar
+.env
+
+# Data historica (archivos CSV grandes, no son codigo fuente)
+data_historica/AAVEUSDT/historico_5m.csv
+data_historica/AAVEUSDT/historico_15m.csv
+data_historica/AAVEUSDT/historico_1h.csv
+data_historica/AAVEUSDT/historico_4h.csv
+data_historica/AAVEUSDT/historico_1d.csv
+data_historica/AAVEUSDT/historico_1m.csv
+data_historica/XRPUSDT/
+
+# Checkpoints de entrenamiento (artefactos intermedios, no produccion)
+# Para promover a produccion usar: shutil.copy2(checkpoint, modelo_produccion.zip)
+ia_local/inference/checkpoints_cazador/
+ia_local/inference/checkpoints_gestion/
+ia_local/inference/checkpoints_elliott/
+ia_local/inference/checkpoints/ppo_XRPUSDT_*.zip
+
+# Copias de auditoria de modelos (solo conservar los actuales de produccion)
+ia_local/inference/modelo_cazador_2*.zip
+ia_local/inference/modelo_elliott_2*.zip
+ia_local/inference/modelo_*_backup_*.zip
+
+# Archivos WAL/SHM de SQLite (volatiles, se recrean automaticamente)
+registro/gestion_*.db-shm
+registro/gestion_*.db-wal
+registro/spot_*.db-shm
+registro/spot_*.db-wal
+
+# MLflow runs (grandes, locales)
+ia_local/mlflow_runs/
+mlflow.db

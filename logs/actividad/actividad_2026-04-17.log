@@ -1,0 +1,70 @@
+2026-04-17 12:36:36 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-17 12:36:36 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-17 12:36:40 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-17 12:41:00 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 12:41:00 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 119.244 lotes.
+2026-04-17 12:41:00 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 119.2 AAVEUSDT a 117.82
+2026-04-17 12:41:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-17 12:41:03 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-17 12:41:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-17 12:41:04 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=120.28 TP=113.2
+2026-04-17 12:42:04 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 12:58:44 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 12:59:49 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 16:36:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 16:38:35 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 16:39:37 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 16:55:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 16:55:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 19:22:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 19:22:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 19:23:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 19:23:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:15:36 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-17 20:15:36 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-17 20:15:39 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-17 20:15:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:15:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:18:00 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-17 20:18:00 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-17 20:18:04 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-17 20:18:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:18:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:20:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:20:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:21:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:21:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:22:22 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-17 20:22:22 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-17 20:22:27 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-17 20:22:30 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:22:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:23:00 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:23:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:23:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:23:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:24:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:24:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:30:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:30:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:32:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:32:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:32:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:33:00 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:33:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:33:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:33:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:33:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:29 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:30 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:49 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:34:49 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:35:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:35:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:36:17 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 20:36:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 20:36:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-17 20:38:21 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 21:11:36 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000051338973 (TAKE_PROFIT_MARKET) cancelada (algo).

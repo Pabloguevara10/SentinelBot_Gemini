@@ -1,0 +1,84 @@
+2026-04-15 00:53:42 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-15 00:53:42 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-15 00:53:45 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-15 03:50:40 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:50:41 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 127.381 lotes.
+2026-04-15 03:50:41 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 127.4 AAVEUSDT a 99.396
+2026-04-15 03:50:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-15 03:50:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-15 03:50:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-15 03:50:44 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=97.33 TP=103.29
+2026-04-15 03:50:51 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:50:57 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:03 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:09 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:15 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:21 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:27 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:33 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:41 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:47 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:53 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:51:58 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:05 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:11 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:17 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:23 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:29 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:35 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:43 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:50 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:52:56 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:01 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:07 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:14 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:20 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:26 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 03:53:38 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 12:24:45 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-15 12:24:45 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-15 12:24:49 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-15 12:24:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-15 12:24:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-15 16:10:08 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:09 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.534 lotes.
+2026-04-15 16:10:09 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 194.5 AAVEUSDT a 106.183
+2026-04-15 16:10:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-15 16:10:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-15 16:10:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-15 16:10:12 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=104.84 TP=111.26
+2026-04-15 16:10:18 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:25 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:30 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:36 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.444 lotes.
+2026-04-15 16:10:42 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:43 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.444 lotes.
+2026-04-15 16:10:52 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:10:54 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.516 lotes.
+2026-04-15 16:11:01 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:11:02 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.444 lotes.
+2026-04-15 16:11:57 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-15 16:12:15 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-15 16:12:15 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-15 16:12:18 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-15 16:14:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-15 16:14:31 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 194.444 lotes.
+2026-04-15 16:14:31 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 194.4 AAVEUSDT a 106.19
+2026-04-15 19:18:38 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-15 19:18:58 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-15 19:18:58 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-15 19:19:10 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-15 21:42:08 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:42:16 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:42:22 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:42:29 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:42:36 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:42:43 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 21:43:06 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-15 22:46:20 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-15 22:46:35 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-15 22:46:35 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-15 22:46:39 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-15 23:45:43 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).

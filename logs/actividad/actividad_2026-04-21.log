@@ -1,0 +1,26 @@
+2026-04-21 13:05:48 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-21 13:05:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: MonitorNoticias listo.
+2026-04-21 13:05:48 | [INFO] | MÓDULO: EjecutorSpot | ACCIÓN: EjecutorSpot iniciado en modo DRY-RUN (simulacion)
+2026-04-21 13:05:48 | [INFO] | MÓDULO: CarteraSpot | ACCIÓN: GestorCarteraSpot iniciado.
+2026-04-21 13:05:48 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: CoordinadorSpot listo.
+2026-04-21 13:05:48 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Hilo de noticias iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: MonitorNoticias iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: Hilo spot iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: CoordinadorSpot iniciado.
+2026-04-21 13:05:50 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-21 13:12:05 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-21 13:12:05 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: MonitorNoticias listo.
+2026-04-21 13:12:05 | [INFO] | MÓDULO: EjecutorSpot | ACCIÓN: EjecutorSpot iniciado en modo DRY-RUN (simulacion)
+2026-04-21 13:12:05 | [INFO] | MÓDULO: CarteraSpot | ACCIÓN: GestorCarteraSpot iniciado.
+2026-04-21 13:12:05 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: CoordinadorSpot listo.
+2026-04-21 13:12:05 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Hilo de noticias iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: MonitorNoticias iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: Hilo spot iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: CoordinadorSpot iniciado.
+2026-04-21 13:12:07 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.

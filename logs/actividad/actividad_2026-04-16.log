@@ -1,0 +1,550 @@
+2026-04-16 02:14:06 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-16 02:14:06 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-16 02:14:09 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-16 06:21:24 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 06:21:24 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 125.244 lotes.
+2026-04-16 06:21:24 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 125.2 AAVEUSDT a 105.37
+2026-04-16 06:21:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-16 06:21:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 06:21:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 06:21:27 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=103.22 TP=109.54
+2026-04-16 09:03:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:17 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:24 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:30 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:50 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:03:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:03 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:10 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:24 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:04:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:17 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:23 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:29 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:48 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:05:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:06:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:07:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:08:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:09:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:10:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:06 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:11:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:12:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:06 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:40 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:47 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:13:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 09:31:01 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:01 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.152 lotes para un riesgo de $263.77
+2026-04-16 09:31:01 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 09:31:07 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:08 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.152 lotes para un riesgo de $263.77
+2026-04-16 09:31:15 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:15 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.189 lotes para un riesgo de $263.77
+2026-04-16 09:31:21 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:22 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.201 lotes para un riesgo de $263.77
+2026-04-16 09:31:29 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:29 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.213 lotes para un riesgo de $263.77
+2026-04-16 09:31:35 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.226 lotes para un riesgo de $263.77
+2026-04-16 09:31:42 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:43 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.250 lotes para un riesgo de $263.77
+2026-04-16 09:31:49 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.250 lotes para un riesgo de $263.77
+2026-04-16 09:31:56 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:31:57 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.263 lotes para un riesgo de $263.77
+2026-04-16 09:32:05 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:06 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.213 lotes para un riesgo de $263.77
+2026-04-16 09:32:06 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 09:32:12 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:12 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.287 lotes para un riesgo de $263.77
+2026-04-16 09:32:20 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:21 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.324 lotes para un riesgo de $263.77
+2026-04-16 09:32:27 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:28 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.337 lotes para un riesgo de $263.77
+2026-04-16 09:32:33 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:34 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.300 lotes para un riesgo de $263.77
+2026-04-16 09:32:40 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:41 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.349 lotes para un riesgo de $263.77
+2026-04-16 09:32:47 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.287 lotes para un riesgo de $263.77
+2026-04-16 09:32:55 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:32:56 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.201 lotes para un riesgo de $263.77
+2026-04-16 09:33:03 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:03 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.213 lotes para un riesgo de $263.77
+2026-04-16 09:33:12 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:13 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.361 lotes para un riesgo de $263.77
+2026-04-16 09:33:13 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 09:33:19 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:20 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.361 lotes para un riesgo de $263.77
+2026-04-16 09:33:27 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:28 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.176 lotes para un riesgo de $263.77
+2026-04-16 09:33:34 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:35 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.189 lotes para un riesgo de $263.77
+2026-04-16 09:33:41 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:42 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.140 lotes para un riesgo de $263.77
+2026-04-16 09:33:48 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.263 lotes para un riesgo de $263.77
+2026-04-16 09:33:55 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:33:56 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.275 lotes para un riesgo de $263.77
+2026-04-16 09:34:02 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:03 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.250 lotes para un riesgo de $263.77
+2026-04-16 09:34:09 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:10 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.250 lotes para un riesgo de $263.77
+2026-04-16 09:34:18 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:19 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.226 lotes para un riesgo de $263.77
+2026-04-16 09:34:19 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 09:34:25 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:26 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.189 lotes para un riesgo de $263.77
+2026-04-16 09:34:32 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:33 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.238 lotes para un riesgo de $263.77
+2026-04-16 09:34:38 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:40 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.263 lotes para un riesgo de $263.77
+2026-04-16 09:34:46 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:46 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.226 lotes para un riesgo de $263.77
+2026-04-16 09:34:52 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:34:53 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.201 lotes para un riesgo de $263.77
+2026-04-16 09:34:59 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:00 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.263 lotes para un riesgo de $263.77
+2026-04-16 09:35:06 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:07 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.361 lotes para un riesgo de $263.77
+2026-04-16 09:35:13 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:14 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.374 lotes para un riesgo de $263.77
+2026-04-16 09:35:23 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:24 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.374 lotes para un riesgo de $263.77
+2026-04-16 09:35:30 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:30 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.374 lotes para un riesgo de $263.77
+2026-04-16 09:35:36 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:37 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.386 lotes para un riesgo de $263.77
+2026-04-16 09:35:44 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:45 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.398 lotes para un riesgo de $263.77
+2026-04-16 09:35:51 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:52 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.411 lotes para un riesgo de $263.77
+2026-04-16 09:35:58 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:35:59 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.423 lotes para un riesgo de $263.77
+2026-04-16 09:36:05 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:06 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.435 lotes para un riesgo de $263.77
+2026-04-16 09:36:12 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:12 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.423 lotes para un riesgo de $263.77
+2026-04-16 09:36:18 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:19 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.398 lotes para un riesgo de $263.77
+2026-04-16 09:36:28 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:29 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.300 lotes para un riesgo de $263.77
+2026-04-16 09:36:35 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.275 lotes para un riesgo de $263.77
+2026-04-16 09:36:42 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:43 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.423 lotes para un riesgo de $263.77
+2026-04-16 09:36:50 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:51 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.435 lotes para un riesgo de $263.77
+2026-04-16 09:36:57 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:36:57 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.435 lotes para un riesgo de $263.77
+2026-04-16 09:37:03 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:03 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.448 lotes para un riesgo de $263.77
+2026-04-16 09:37:10 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:10 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.448 lotes para un riesgo de $263.77
+2026-04-16 09:37:16 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:17 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.460 lotes para un riesgo de $263.77
+2026-04-16 09:37:23 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:23 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.472 lotes para un riesgo de $263.77
+2026-04-16 09:37:33 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:33 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.485 lotes para un riesgo de $263.77
+2026-04-16 09:37:39 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:40 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.497 lotes para un riesgo de $263.77
+2026-04-16 09:37:46 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:47 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.522 lotes para un riesgo de $263.77
+2026-04-16 09:37:54 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:37:54 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.547 lotes para un riesgo de $263.77
+2026-04-16 09:38:00 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:01 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.571 lotes para un riesgo de $263.77
+2026-04-16 09:38:07 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:07 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.584 lotes para un riesgo de $263.77
+2026-04-16 09:38:13 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:14 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.559 lotes para un riesgo de $263.77
+2026-04-16 09:38:20 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:21 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.472 lotes para un riesgo de $263.77
+2026-04-16 09:38:27 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:28 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.435 lotes para un riesgo de $263.77
+2026-04-16 09:38:37 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:38 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.423 lotes para un riesgo de $263.77
+2026-04-16 09:38:44 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:45 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.584 lotes para un riesgo de $263.77
+2026-04-16 09:38:51 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:51 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.596 lotes para un riesgo de $263.77
+2026-04-16 09:38:58 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:38:59 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.609 lotes para un riesgo de $263.77
+2026-04-16 09:39:05 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:39:06 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.621 lotes para un riesgo de $263.77
+2026-04-16 09:39:12 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:39:13 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.584 lotes para un riesgo de $263.77
+2026-04-16 09:39:19 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:39:20 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.534 lotes para un riesgo de $263.77
+2026-04-16 09:39:26 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:39:27 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.621 lotes para un riesgo de $263.77
+2026-04-16 09:39:33 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:39:34 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.633 lotes para un riesgo de $263.77
+2026-04-16 09:41:52 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:41:53 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.670 lotes para un riesgo de $263.77
+2026-04-16 09:41:59 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:00 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.683 lotes para un riesgo de $263.77
+2026-04-16 09:42:07 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:08 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.695 lotes para un riesgo de $263.77
+2026-04-16 09:42:14 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:14 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.708 lotes para un riesgo de $263.77
+2026-04-16 09:42:20 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:21 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.720 lotes para un riesgo de $263.77
+2026-04-16 09:42:28 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:28 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.745 lotes para un riesgo de $263.77
+2026-04-16 09:42:34 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:35 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.745 lotes para un riesgo de $263.77
+2026-04-16 09:42:41 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:42 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.745 lotes para un riesgo de $263.77
+2026-04-16 09:42:49 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-16 09:42:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 133.720 lotes para un riesgo de $263.77
+2026-04-16 10:06:24 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 10:06:24 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 126.741 lotes.
+2026-04-16 10:06:24 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 126.7 AAVEUSDT a 104.227
+2026-04-16 10:06:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-16 10:06:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 10:06:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 10:06:27 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=102.56 TP=108.84
+2026-04-16 10:51:56 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:15 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:52:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:49 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:55:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:15 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:22 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:29 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:48 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:56:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:57:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:58:30 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:58:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:58:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:58:50 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:22 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:41 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:48 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 10:59:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:41 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:48 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:00:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:01:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:06 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:02:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:24 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:44 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:03:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:04:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:04:10 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:04:17 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:04:24 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:04:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:40 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:06:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:00 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:13 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:07:40 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:38:04 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 11:52:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 2
+2026-04-16 12:39:27 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-16 12:39:41 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-16 12:39:41 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-16 12:39:46 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-16 13:41:54 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 13:41:54 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 137.581 lotes.
+2026-04-16 13:41:54 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 137.6 AAVEUSDT a 111.967
+2026-04-16 13:41:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-16 13:41:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 13:42:58 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 13:43:00 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 137.544 lotes.
+2026-04-16 13:47:15 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 13:47:16 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 137.310 lotes.
+2026-04-16 14:06:59 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-16 14:07:11 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-16 14:07:11 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-16 14:07:14 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-16 14:07:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:07:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:07:19 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:07:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:07:56 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:07:56 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:08:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:08:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:08:32 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:09:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:09:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:09:07 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:09:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:09:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:09:43 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:10:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:10:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:10:19 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:10:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:10:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:10:55 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:11:29 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:11:30 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:11:30 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:12:03 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:12:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:12:05 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:12:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:12:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:12:39 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:13:13 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:13:14 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:13:14 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:13:49 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:13:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:13:51 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:14:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:14:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:14:27 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:15:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:15:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:15:02 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:15:36 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:15:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:15:37 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:16:12 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:16:13 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:16:13 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:16:48 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:16:49 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:16:49 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:17:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:17:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:17:26 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:18:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:18:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:18:02 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:18:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:18:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:18:37 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:19:10 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:19:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:19:11 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 14:19:25 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-16 14:19:37 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-16 14:19:37 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-16 14:19:40 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-16 14:19:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 14:19:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 14:19:46 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=113.65 TP=108.61
+2026-04-16 15:40:54 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 15:40:54 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 125.483 lotes.
+2026-04-16 15:40:54 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 125.5 AAVEUSDT a 117.0
+2026-04-16 15:40:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-16 15:40:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 15:40:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 15:40:58 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=119.48 TP=112.45
+2026-04-16 15:40:58 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 15:40:59 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 15:40:59 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=118.75 TP=113.49
+2026-04-16 15:44:03 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-16 17:16:00 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 17:22:17 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 17:24:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 17:26:10 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 17:27:24 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 17:28:19 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 17:29:25 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 17:49:50 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-16 17:49:50 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-16 17:49:54 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-16 17:49:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-16 21:28:50 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:28:50 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 201.952 lotes.
+2026-04-16 21:28:50 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 202.0 AAVEUSDT a 113.898
+2026-04-16 21:28:51 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-16 21:28:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 21:28:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 21:28:53 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=111.43 TP=118.25
+2026-04-16 21:29:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-16 21:29:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-16 21:29:09 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=112.0 TP=117.12
+2026-04-16 21:29:53 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:31:59 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:45:46 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:47:50 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:48:55 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:50:01 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 21:56:12 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 22:20:17 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-16 22:24:21 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-17 02:58:53 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 02:58:54 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 126.895 lotes.
+2026-04-17 02:58:54 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 126.9 AAVEUSDT a 114.283
+2026-04-17 02:58:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-17 02:58:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-17 02:58:57 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-17 02:58:57 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=115.74 TP=108.93
+2026-04-17 04:34:21 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-17 04:34:22 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-17 04:34:22 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=115.99 TP=110.85
+2026-04-17 04:38:39 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 04:39:47 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 05:31:47 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:31:48 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.387 lotes para un riesgo de $278.21
+2026-04-17 05:31:55 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:31:55 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.546 lotes para un riesgo de $278.21
+2026-04-17 05:32:01 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:02 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.250 lotes para un riesgo de $278.21
+2026-04-17 05:32:07 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:08 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.205 lotes para un riesgo de $278.21
+2026-04-17 05:32:15 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:16 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.296 lotes para un riesgo de $278.21
+2026-04-17 05:32:22 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:23 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.171 lotes para un riesgo de $278.21
+2026-04-17 05:32:28 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:29 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.217 lotes para un riesgo de $278.21
+2026-04-17 05:32:35 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.239 lotes para un riesgo de $278.21
+2026-04-17 05:32:41 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: SHORT
+2026-04-17 05:32:42 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 131.580 lotes para un riesgo de $278.21
+2026-04-17 09:21:53 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 09:21:53 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 117.996 lotes.
+2026-04-17 09:21:53 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 118.0 AAVEUSDT a 117.991
+2026-04-17 09:21:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-17 09:21:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-17 09:21:56 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-17 09:21:56 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=120.25 TP=113.17
+2026-04-17 09:23:25 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-17 09:23:26 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-17 09:23:26 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=119.76 TP=114.45
+2026-04-17 09:26:03 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-17 10:15:47 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-17 12:36:24 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).

@@ -1,0 +1,968 @@
+2026-04-20 00:31:04 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-20 00:31:04 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: MonitorNoticias listo.
+2026-04-20 00:31:04 | [INFO] | MÓDULO: EjecutorSpot | ACCIÓN: EjecutorSpot iniciado en modo DRY-RUN (simulacion)
+2026-04-20 00:31:04 | [INFO] | MÓDULO: CarteraSpot | ACCIÓN: GestorCarteraSpot iniciado.
+2026-04-20 00:31:04 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: CoordinadorSpot listo.
+2026-04-20 00:31:04 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Hilo de noticias iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: MonitorNoticias iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: Hilo spot iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: CoordinadorSpot iniciado.
+2026-04-20 00:31:08 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-20 00:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:31:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 00:31:32 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: Cargando FinBERT (primera vez, puede tardar 30-60s)...
+2026-04-20 00:31:38 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 00:31:38
+📉 Caida actual: 21.38% desde max 72h (118.6900)
+⏳ En espera: RSI 1h 47.3 > umbral 42 para tramo 1
+2026-04-20 00:34:41 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: FinBERT cargado correctamente.
+2026-04-20 00:34:41 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.930 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 00:34:41 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: BLACKOUT AUTO activado: Sentimiento negativo severo: score=-0.930 (3 noticias analizadas)
+2026-04-20 00:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:36:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 00:36:33 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.930 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 00:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 00:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.930 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 00:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:46:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 00:46:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.930 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 00:46:53 | [INFO] | MÓDULO: IA_Local | ACCIÓN: Accion IA: SELL qty=118.0 conf=0.92 regimen=None
+2026-04-20 00:46:53 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Override manual activado: 118.0 lotes.
+2026-04-20 00:46:53 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 118.0 AAVEUSDT a MARKET
+2026-04-20 00:46:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 00:46:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 00:46:55 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 00:46:55 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=94.26 TP=88.52
+2026-04-20 00:47:21 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=92.36 id_sesion=202
+2026-04-20 00:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 2 noticias obtenidas.
+2026-04-20 00:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.942 | Noticias: 2 | Estado: Pocas noticias (2/3 min)
+2026-04-20 00:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 00:56:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 4 noticias obtenidas.
+2026-04-20 00:56:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.939 | Noticias: 4 | Estado: OK — 4 noticias clasificadas
+2026-04-20 01:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:01:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 01:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.948 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 01:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:06:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 4 noticias obtenidas.
+2026-04-20 01:06:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.939 | Noticias: 4 | Estado: OK — 4 noticias clasificadas
+2026-04-20 01:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 3 noticias obtenidas.
+2026-04-20 01:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.948 | Noticias: 3 | Estado: OK — 3 noticias clasificadas
+2026-04-20 01:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 5 noticias obtenidas.
+2026-04-20 01:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.889 | Noticias: 5 | Estado: OK — 5 noticias clasificadas
+2026-04-20 01:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 7 noticias obtenidas.
+2026-04-20 01:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.870 | Noticias: 7 | Estado: OK — 7 noticias clasificadas
+2026-04-20 01:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:26:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 7 noticias obtenidas.
+2026-04-20 01:26:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.870 | Noticias: 7 | Estado: OK — 7 noticias clasificadas
+2026-04-20 01:28:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 01:28:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 01:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 7 noticias obtenidas.
+2026-04-20 01:31:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.870 | Noticias: 7 | Estado: OK — 7 noticias clasificadas
+2026-04-20 01:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:36:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 7 noticias obtenidas.
+2026-04-20 01:36:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.870 | Noticias: 7 | Estado: OK — 7 noticias clasificadas
+2026-04-20 01:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:41:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 01:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 01:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 01:46:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 01:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 01:51:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 01:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 01:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 01:56:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:01:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 02:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 02:06:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:11:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 02:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 02:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:21:29 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:21:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:21:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.463 en zona de alerta.
+2026-04-20 02:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:26:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 8 noticias obtenidas.
+2026-04-20 02:26:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.657 | Noticias: 8 | Estado: OK — 8 noticias clasificadas
+2026-04-20 02:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:31:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.463 en zona de alerta.
+2026-04-20 02:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:36:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:36:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:41:11 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053204209 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 02:41:13 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=0.44% MFE=1.76% Eficiencia=25.15% Snapshots=4757
+2026-04-20 02:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:41:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:45:39 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 02:45:40 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 161.464 lotes.
+2026-04-20 02:45:40 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 161.5 AAVEUSDT a 93.801
+2026-04-20 02:45:40 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 02:45:41 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 02:45:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 02:45:42 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=94.29 TP=88.74
+2026-04-20 02:45:44 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=93.801 id_sesion=203
+2026-04-20 02:46:07 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053261848 (STOP_MARKET) cancelada (algo).
+2026-04-20 02:46:08 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053261865 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 02:46:10 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=1.42% MFE=1.49% Eficiencia=95.00% Snapshots=22
+2026-04-20 02:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:46:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:51:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 02:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 02:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 02:56:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:01:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:06:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:11:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:16:33 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:21:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 03:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.387 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 03:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:26:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:26:33 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.463 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 03:31:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.387 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 03:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:36:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 03:36:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.387 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 03:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 03:41:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.387 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 03:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 03:46:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.387 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 03:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:51:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 03:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 03:56:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 03:58:36 | [INFO] | MÓDULO: IA_Local | ACCIÓN: Accion IA: SELL qty=119.1 conf=0.90 regimen=None
+2026-04-20 03:58:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Override manual activado: 119.1 lotes.
+2026-04-20 03:58:36 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 119.1 AAVEUSDT a MARKET
+2026-04-20 03:58:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 03:58:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 03:58:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 03:58:38 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=93.99 TP=88.27
+2026-04-20 03:59:01 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=92.23022670025 id_sesion=204
+2026-04-20 04:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:01:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:26:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:26:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:31:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:36:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:36:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:41:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 04:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 04:56:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 04:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.370 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 05:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 05:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.263 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 05:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:06:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 05:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.263 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 05:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 05:11:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.263 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 05:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 05:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.350 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 05:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.350 en zona de alerta.
+2026-04-20 05:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 11 noticias obtenidas.
+2026-04-20 05:21:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.234 | Noticias: 11 | Estado: OK — 11 noticias clasificadas
+2026-04-20 05:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:26:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 12 noticias obtenidas.
+2026-04-20 05:26:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.350 | Noticias: 12 | Estado: OK — 12 noticias clasificadas
+2026-04-20 05:26:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.350 en zona de alerta.
+2026-04-20 05:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 05:31:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.414 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 05:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:36:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 05:36:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.414 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 05:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:41:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 05:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.414 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 05:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 05:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.414 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 05:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 05:51:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.414 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 05:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 05:56:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 05:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.491 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:00:36 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:00:36 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 06:01:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.491 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:06:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 06:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.491 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:11:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 06:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.491 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 06:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.477 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 06:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 13 noticias obtenidas.
+2026-04-20 06:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.477 | Noticias: 13 | Estado: OK — 13 noticias clasificadas
+2026-04-20 06:26:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:26:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 06:26:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.349 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:31:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:31:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 06:31:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.349 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 06:33:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:33:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:33:47 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:33:47 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:34:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:34:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:34:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:34:54 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:35:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:35:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:35:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:35:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:36:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:36:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:36:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:36:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 16 noticias obtenidas.
+2026-04-20 06:36:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.145 | Noticias: 16 | Estado: OK — 16 noticias clasificadas
+2026-04-20 06:36:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Blackout IA levantado: score -0.145 recuperado.
+2026-04-20 06:36:39 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 06:36:39
+📉 Caida actual: 24.37% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=26.8 fuera de zona (28-50) | B✔ RSI 1h=36.4 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=26.8 fuera de zona (28-50)
+   B✔ RSI 1h=36.4 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 06:38:34 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 06:39:40 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 06:41:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:41:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 15 noticias obtenidas.
+2026-04-20 06:41:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.285 | Noticias: 15 | Estado: OK — 15 noticias clasificadas
+2026-04-20 06:43:55 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 06:46:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:46:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 15 noticias obtenidas.
+2026-04-20 06:46:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.285 | Noticias: 15 | Estado: OK — 15 noticias clasificadas
+2026-04-20 06:51:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:51:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 16 noticias obtenidas.
+2026-04-20 06:51:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.145 | Noticias: 16 | Estado: OK — 16 noticias clasificadas
+2026-04-20 06:56:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 06:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 16 noticias obtenidas.
+2026-04-20 06:56:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.424 | Noticias: 16 | Estado: OK — 16 noticias clasificadas
+2026-04-20 06:56:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.424 en zona de alerta.
+2026-04-20 06:59:15 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:59:15 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 06:59:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 06:59:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:02 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:03 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:00:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:01:10 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:01:11 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:01:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 07:01:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 15 noticias obtenidas.
+2026-04-20 07:01:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.415 | Noticias: 15 | Estado: OK — 15 noticias clasificadas
+2026-04-20 07:01:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:01:35 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:02:22 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:02:22 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:02:45 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:02:46 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:01 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:19 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:04:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:05:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:05:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:06:13 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 07:06:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 07:06:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 07:06:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.407 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 07:07:18 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 07:08:22 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 07:08:37 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 07:08:38 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 07:09:22 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 07:11:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 07:11:30 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 07:11:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.266 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 07:12:32 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 07:16:05 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053307811 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 07:16:06 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=2.42% MFE=3.33% Eficiencia=72.64% Snapshots=8297
+2026-04-20 07:16:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 07:16:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 14 noticias obtenidas.
+2026-04-20 07:16:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.266 | Noticias: 14 | Estado: OK — 14 noticias clasificadas
+2026-04-20 07:21:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 07:21:31 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 17 noticias obtenidas.
+2026-04-20 07:21:32 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.134 | Noticias: 17 | Estado: OK — 17 noticias clasificadas
+2026-04-20 08:53:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 08:53:14
+📉 Caida actual: 23.64% desde max 72h (118.6900)
+✅ COMPRAR — Tramo 1 | Score 2/3
+   A✔ RSI 4h=28.4 en zona pullback (28-50)
+   B✔ RSI 1h=40.8 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 08:53:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:53:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 08:53:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 19 noticias obtenidas.
+2026-04-20 08:53:24 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.098 | Noticias: 19 | Estado: OK — 19 noticias clasificadas
+2026-04-20 08:53:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:54:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:54:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:55:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:55:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:56:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 08:58:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 08:58:22 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 08:58:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.025 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:03:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:03:24 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:03:25 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.025 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:08:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:08:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:08:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:08:22 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.025 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:08:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:09:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:09:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:12:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:12:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:13:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:13:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:13:23 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:13:24 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.017 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:13:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:14:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:14:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:15:15 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:15:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:16:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:16:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:17:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: WARN: USDT disponible 0.00 < minimo 10.0. Tramo omitido.
+2026-04-20 09:18:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:18:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:18:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.011 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:23:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:23:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:23:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.036 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:27:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 09:27:14
+📉 Caida actual: 24.20% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=26.9 fuera de zona (28-50) | B✔ RSI 1h=38.3 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=26.9 fuera de zona (28-50)
+   B✔ RSI 1h=38.3 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 09:28:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:28:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:28:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.011 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:33:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:33:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:33:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.050 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:38:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:38:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:38:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.003 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:43:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:43:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:43:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.050 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:47:48 | [INFO] | MÓDULO: IA_Local | ACCIÓN: Accion IA: SELL qty=127.3 conf=0.85 regimen=None
+2026-04-20 09:47:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Override manual activado: 127.3 lotes.
+2026-04-20 09:47:49 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 127.3 AAVEUSDT a MARKET
+2026-04-20 09:47:50 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 09:47:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 09:47:53 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 09:47:53 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=91.56 TP=85.99
+2026-04-20 09:48:12 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=89.73048703849 id_sesion=205
+2026-04-20 09:48:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:48:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:48:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.077 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:53:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:53:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:53:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.042 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 09:58:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 09:58:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 09:58:21 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.077 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:03:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:03:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:03:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.042 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:08:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:08:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:08:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.042 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:13:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:13:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:13:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.069 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:18:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:18:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:18:20 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.077 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:23:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:23:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:23:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.159 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:28:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:28:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:28:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.201 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:33:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:33:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:33:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.115 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:38:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:38:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:38:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.115 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:43:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:43:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:43:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.115 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:47:09 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 10:48:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:48:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:48:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.115 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:49:19 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 10:53:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:53:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:53:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.027 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 10:56:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 10:56:44
+📉 Caida actual: 24.98% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=25.7 fuera de zona (28-50) | B✔ RSI 1h=35.3 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=25.7 fuera de zona (28-50)
+   B✔ RSI 1h=35.3 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 10:58:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 10:58:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 10:58:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.027 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:03:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:03:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:03:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.027 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:08:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:08:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:08:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.027 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:09:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:09:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:09:46 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:09:46
+📉 Caida actual: 25.52% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=24.8 fuera de zona (28-50) | B✔ RSI 1h=33.2 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=24.8 fuera de zona (28-50)
+   B✔ RSI 1h=33.2 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:12:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:12:44
+📉 Caida actual: 26.24% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=24.6 fuera de zona (28-50) | B✔ RSI 1h=32.8 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=24.6 fuera de zona (28-50)
+   B✔ RSI 1h=32.8 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:13:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:13:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:13:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.094 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:13:20 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: ENTRADA_OLA_BAJISTA
+2026-04-20 11:14:25 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: ENTRADA_OLA_BAJISTA
+2026-04-20 11:16:31 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:16:31 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.752 lotes para un riesgo de $310.76
+2026-04-20 11:16:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:16:37 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:16:38 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.773 lotes para un riesgo de $310.76
+2026-04-20 11:16:44 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:16:44 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.773 lotes para un riesgo de $310.76
+2026-04-20 11:16:50 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:16:51 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.708 lotes para un riesgo de $310.76
+2026-04-20 11:16:57 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:16:57 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.686 lotes para un riesgo de $310.76
+2026-04-20 11:17:03 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:03 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.664 lotes para un riesgo de $310.76
+2026-04-20 11:17:09 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:09 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.642 lotes para un riesgo de $310.76
+2026-04-20 11:17:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:17:14
+📉 Caida actual: 25.68% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=24.4 fuera de zona (28-50) | B✔ RSI 1h=32.3 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=24.4 fuera de zona (28-50)
+   B✔ RSI 1h=32.3 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:17:15 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:16 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.620 lotes para un riesgo de $310.76
+2026-04-20 11:17:21 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:22 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.599 lotes para un riesgo de $310.76
+2026-04-20 11:17:29 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:29 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.577 lotes para un riesgo de $310.76
+2026-04-20 11:17:36 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:36 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.599 lotes para un riesgo de $310.76
+2026-04-20 11:17:36 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:17:42 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:43 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.642 lotes para un riesgo de $310.76
+2026-04-20 11:17:48 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:49 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.642 lotes para un riesgo de $310.76
+2026-04-20 11:17:55 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:17:56 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.620 lotes para un riesgo de $310.76
+2026-04-20 11:18:03 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:04 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.577 lotes para un riesgo de $310.76
+2026-04-20 11:18:09 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:10 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.533 lotes para un riesgo de $310.76
+2026-04-20 11:18:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:18:15 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:16 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.511 lotes para un riesgo de $310.76
+2026-04-20 11:18:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:18:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.094 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:18:21 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:22 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.489 lotes para un riesgo de $310.76
+2026-04-20 11:18:28 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:28 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.446 lotes para un riesgo de $310.76
+2026-04-20 11:18:36 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:37 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.511 lotes para un riesgo de $310.76
+2026-04-20 11:18:37 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:18:42 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:43 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.359 lotes para un riesgo de $310.76
+2026-04-20 11:18:49 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:50 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.315 lotes para un riesgo de $310.76
+2026-04-20 11:18:56 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:18:56 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.271 lotes para un riesgo de $310.76
+2026-04-20 11:19:02 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:19:02 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.271 lotes para un riesgo de $310.76
+2026-04-20 11:19:08 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:19:09 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.228 lotes para un riesgo de $310.76
+2026-04-20 11:19:17 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:19:18 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.184 lotes para un riesgo de $310.76
+2026-04-20 11:19:23 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:19:24 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.163 lotes para un riesgo de $310.76
+2026-04-20 11:19:29 | [INFO] | MÓDULO: Comparador VIP | ACCIÓN: Señal detectada: LONG
+2026-04-20 11:19:30 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación VIP: Calculados 192.163 lotes para un riesgo de $310.76
+2026-04-20 11:19:40 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:22:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:22:44
+📉 Caida actual: 25.10% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=25.2 fuera de zona (28-50) | B✔ RSI 1h=34.2 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=25.2 fuera de zona (28-50)
+   B✔ RSI 1h=34.2 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:23:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:23:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:23:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.114 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:28:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:28:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:28:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:33:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:33:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:33:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.068 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:35:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:35:44
+📉 Caida actual: 25.69% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=24.9 fuera de zona (28-50) | B✔ RSI 1h=33.3 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=24.9 fuera de zona (28-50)
+   B✔ RSI 1h=33.3 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:38:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:38:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:38:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:40:30 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:41:35 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:42:41 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:43:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:43:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:43:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:43:45 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:44:45 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:48:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:48:14
+📉 Caida actual: 26.20% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=24.1 fuera de zona (28-50) | B✔ RSI 1h=31.6 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=24.1 fuera de zona (28-50)
+   B✔ RSI 1h=31.6 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:48:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:48:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:48:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:49:18 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:49:20 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:49:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:49:43 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:08 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:09 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:27 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:28 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:50:52 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:52:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:52:06 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:52:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 11:52:14
+📉 Caida actual: 27.05% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=23.1 fuera de zona (28-50) | B✔ RSI 1h=29.5 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=23.1 fuera de zona (28-50)
+   B✔ RSI 1h=29.5 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 11:52:31 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_NUEVA_STOP_MARKET OK en intento 1
+2026-04-20 11:52:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: CANCELAR_ANTIGUA_STOP_MARKET OK en intento 1
+2026-04-20 11:53:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:53:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:53:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.068 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:56:18 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:58:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 11:58:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 11:58:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 11:58:22 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 11:59:26 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:00:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:01:14 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 12:01:14
+📉 Caida actual: 26.54% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=23.3 fuera de zona (28-50) | B✔ RSI 1h=29.9 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=23.3 fuera de zona (28-50)
+   B✔ RSI 1h=29.9 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 12:01:36 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:03:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:03:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:03:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.099 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:08:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:08:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:08:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.008 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:09:00 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:10:06 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:11:12 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:12:18 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:13:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:13:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:13:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.088 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:13:23 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_SUELO
+2026-04-20 12:15:03 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053492623 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 12:15:05 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=2.53% MFE=3.56% Eficiencia=71.16% Snapshots=5885
+2026-04-20 12:18:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:18:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:18:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.088 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:23:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:23:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:23:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.088 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:24:44 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 12:24:44
+📉 Caida actual: 25.99% desde max 72h (118.6900)
+⏳ En espera: Score coordinacion 1/2 insuficiente: A✘ RSI 4h=25.4 fuera de zona (28-50) | B✔ RSI 1h=32.9 <= umbral 42 | C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+   A✘ RSI 4h=25.4 fuera de zona (28-50)
+   B✔ RSI 1h=32.9 <= umbral 42
+   C✘ Sin confirmacion de futuros ni tendencia 4h alcista
+2026-04-20 12:28:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:28:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:28:19 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.088 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 12:33:14 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 12:33:17 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 12:33:18 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.088 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:04:25 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-20 14:04:25 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: MonitorNoticias listo.
+2026-04-20 14:04:25 | [INFO] | MÓDULO: EjecutorSpot | ACCIÓN: EjecutorSpot iniciado en modo DRY-RUN (simulacion)
+2026-04-20 14:04:25 | [INFO] | MÓDULO: CarteraSpot | ACCIÓN: GestorCarteraSpot iniciado.
+2026-04-20 14:04:25 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: CoordinadorSpot listo.
+2026-04-20 14:04:25 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Hilo de noticias iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: MonitorNoticias iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: Hilo spot iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: CoordinadorSpot iniciado.
+2026-04-20 14:04:29 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-20 14:04:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:04:47 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:04:47 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: Cargando FinBERT (primera vez, puede tardar 30-60s)...
+2026-04-20 14:04:59 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: FinBERT cargado correctamente.
+2026-04-20 14:05:00 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 14:05:00
+📉 Caida actual: 23.84% desde max 72h (118.0600)
+⏳ En espera: RSI 1h 44.6 > umbral 42 para tramo 1
+2026-04-20 14:05:01 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.006 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:09:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:09:46 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:09:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.006 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:14:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:14:47 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:14:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.068 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:19:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:19:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:19:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.068 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:24:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:24:47 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:24:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.059 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:29:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:29:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:29:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.112 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:34:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:34:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:34:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:39:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:39:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:39:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:44:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:44:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:44:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:49:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:49:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:49:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:52:04 | [INFO] | MÓDULO: IA_Local | ACCIÓN: Accion IA: SELL qty=132.8 conf=0.94 regimen=None
+2026-04-20 14:52:04 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Override manual activado: 132.8 lotes.
+2026-04-20 14:52:04 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 132.8 AAVEUSDT a MARKET
+2026-04-20 14:52:05 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 14:52:06 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 14:52:07 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 14:52:07 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=91.87 TP=86.28
+2026-04-20 14:52:36 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=90.16 id_sesion=206
+2026-04-20 14:54:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:54:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:54:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 14:59:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 14:59:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 14:59:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:00:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 15:00:30
+📉 Caida actual: 23.29% desde max 72h (117.5200)
+⏳ En espera: RSI 1h 45.0 > umbral 42 para tramo 1
+2026-04-20 15:04:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:04:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:04:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:09:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:09:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:09:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:14:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:14:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:14:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:19:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:19:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:19:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:24:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:24:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:24:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: +0.012 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:29:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:29:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:29:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:34:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:34:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:34:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:39:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:39:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:39:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:44:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:44:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:44:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:49:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:49:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:49:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:54:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:54:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:54:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 15:59:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 15:59:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 15:59:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:04:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:04:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:04:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:08:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:08:30
+📉 Caida actual: 21.77% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 47.2 > umbral 42 para tramo 1
+2026-04-20 16:09:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:09:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:09:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:10:20 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053654072 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 16:10:21 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=-1.93% MFE=0.62% Eficiencia=-310.71% Snapshots=3091
+2026-04-20 16:14:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:14:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:14:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.087 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:16:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:16:30
+📉 Caida actual: 20.99% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 54.9 > umbral 42 para tramo 1
+2026-04-20 16:16:38 | [INFO] | MÓDULO: IA_Local | ACCIÓN: Accion IA: SELL qty=124.7 conf=0.95 regimen=None
+2026-04-20 16:16:39 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Override manual activado: 124.7 lotes.
+2026-04-20 16:16:39 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN SELL 124.7 AAVEUSDT a MARKET
+2026-04-20 16:16:39 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 16:16:41 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 16:16:42 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 16:16:42 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=94.33 TP=88.59
+2026-04-20 16:17:04 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: SHORT AAVEUSDT entry=92.54 id_sesion=207
+2026-04-20 16:19:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:19:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:19:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.156 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:20:51 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:22:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:22:30
+📉 Caida actual: 20.27% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 57.3 > umbral 42 para tramo 1
+2026-04-20 16:24:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:24:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:24:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.156 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:27:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:27:30
+📉 Caida actual: 19.52% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 59.5 > umbral 42 para tramo 1
+2026-04-20 16:28:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:28:30
+📉 Caida actual: 20.26% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 59.8 > umbral 42 para tramo 1
+2026-04-20 16:29:13 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:29:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:29:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:29:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.156 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:34:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:34:48 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:34:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.156 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:36:00 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:36:00
+📉 Caida actual: 19.44% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 60.0 > umbral 42 para tramo 1
+2026-04-20 16:36:16 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053697706 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 16:36:18 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: SHORT AAVEUSDT PnL=-2.04% Snapshots=779
+2026-04-20 16:37:31 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: ENTRADA_OLA_ALCISTA
+2026-04-20 16:37:31 | [INFO] | MÓDULO: Gestor de Riesgo | ACCIÓN: Aprobación MTF: Calculados 159.278 lotes.
+2026-04-20 16:37:31 | [INFO] | MÓDULO: Disparador | ACCIÓN: Enviando ORDEN BUY 159.3 AAVEUSDT a MARKET
+2026-04-20 16:37:32 | [INFO] | MÓDULO: Coordinador | ACCIÓN: ABRIR_POSICION OK en intento 1
+2026-04-20 16:37:33 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_SL OK en intento 1
+2026-04-20 16:37:34 | [INFO] | MÓDULO: Coordinador | ACCIÓN: COLOCAR_TP OK en intento 1
+2026-04-20 16:37:34 | [INFO] | MÓDULO: Asegurador | ACCIÓN: Posicion blindada SL=92.78 TP=98.46
+2026-04-20 16:37:59 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion abierta: LONG AAVEUSDT entry=94.69 id_sesion=208
+2026-04-20 16:38:34 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: ENTRADA_OLA_ALCISTA
+2026-04-20 16:39:39 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: ENTRADA_OLA_ALCISTA
+2026-04-20 16:39:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:39:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:39:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.156 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:40:39 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:41:44 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:42:46 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:43:50 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:44:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:44:51 | [INFO] | MÓDULO: Motor MTF | ACCIÓN: Señal detectada: REBALANCEO_TECHO
+2026-04-20 16:44:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:44:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.137 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:48:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 16:48:30
+📉 Caida actual: 20.46% desde max 72h (117.2200)
+⏳ En espera: RSI 1h 56.5 > umbral 42 para tramo 1
+2026-04-20 16:49:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:49:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:49:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.137 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:54:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:54:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:54:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.211 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 16:59:17 | [INFO] | MÓDULO: Sync_Cierres | ACCIÓN: Orden huerfana 1000000053707935 (TAKE_PROFIT_MARKET) cancelada (algo).
+2026-04-20 16:59:18 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Sesion cerrada: LONG AAVEUSDT PnL=-2.12% MFE=0.02% Eficiencia=-10050.00% Snapshots=849
+2026-04-20 16:59:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 16:59:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 16:59:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.211 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:04:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:04:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:04:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.211 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:09:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:09:49 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:09:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.342 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:09:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: ALERTA: score -0.342 en zona de alerta.
+2026-04-20 17:14:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:14:50 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:14:51 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.240 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:19:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:19:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:19:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:22:00 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 17:22:00
+📉 Caida actual: 21.05% desde max 72h (116.6100)
+⏳ En espera: RSI 1h 52.2 > umbral 42 para tramo 1
+2026-04-20 17:24:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:24:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:24:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:29:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:29:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:29:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:34:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:34:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:34:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:39:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:39:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:39:55 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:44:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:44:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:44:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:49:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:49:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:49:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:54:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:54:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:54:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 17:58:00 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 17:58:00
+📉 Caida actual: 20.50% desde max 72h (116.6100)
+⏳ En espera: RSI 1h 55.1 > umbral 42 para tramo 1
+2026-04-20 17:59:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 17:59:52 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 17:59:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 18:00:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 18:00:30
+📉 Caida actual: 19.89% desde max 72h (116.0500)
+⏳ En espera: RSI 1h 56.3 > umbral 42 para tramo 1
+2026-04-20 18:04:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 18:04:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 20 noticias obtenidas.
+2026-04-20 18:04:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.243 | Noticias: 20 | Estado: OK — 20 noticias clasificadas
+2026-04-20 18:05:30 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 18:05:30
+📉 Caida actual: 20.41% desde max 72h (116.0500)
+⏳ En espera: RSI 1h 54.8 > umbral 42 para tramo 1
+2026-04-20 18:09:44 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 18:09:53 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 18 noticias obtenidas.
+2026-04-20 18:09:54 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.232 | Noticias: 18 | Estado: OK — 18 noticias clasificadas
+2026-04-20 18:12:03 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Sistema apagado por el usuario (Ctrl+C).
+2026-04-20 18:43:43 | [INFO] | MÓDULO: IA_Local | ACCIÓN: IAClient conectado. Modo hibrido activado.
+2026-04-20 18:43:43 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: MonitorNoticias listo.
+2026-04-20 18:43:43 | [INFO] | MÓDULO: EjecutorSpot | ACCIÓN: EjecutorSpot iniciado en modo DRY-RUN (simulacion)
+2026-04-20 18:43:43 | [INFO] | MÓDULO: CarteraSpot | ACCIÓN: GestorCarteraSpot iniciado.
+2026-04-20 18:43:43 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: CoordinadorSpot listo.
+2026-04-20 18:43:43 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Módulos instanciados y variables de estado cargadas.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: MonitorGestion | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: Gestion_IA | ACCIÓN: Monitor pasivo iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Hilo de noticias iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: MonitorNoticias iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: Hilo spot iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: CoordinadorSpot iniciado.
+2026-04-20 18:43:46 | [INFO] | MÓDULO: Main_Orquestador | ACCIÓN: Hilo motor, escucha y Telegram iniciados.
+2026-04-20 18:44:01 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 18:44:12 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 15 noticias obtenidas.
+2026-04-20 18:44:12 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: Cargando FinBERT (primera vez, puede tardar 30-60s)...
+2026-04-20 18:44:17 | [INFO] | MÓDULO: CoordinadorSpot | ACCIÓN: 🎯 CazadorCaidas — 18:44:17
+📉 Caida actual: 21.28% desde max 72h (116.0500)
+⏳ En espera: RSI 1h 49.4 > umbral 42 para tramo 1
+2026-04-20 18:44:29 | [INFO] | MÓDULO: ClasificadorRiesgo | ACCIÓN: FinBERT cargado correctamente.
+2026-04-20 18:44:33 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.246 | Noticias: 15 | Estado: OK — 15 noticias clasificadas
+2026-04-20 18:49:01 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Obteniendo noticias recientes...
+2026-04-20 18:49:13 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: 15 noticias obtenidas.
+2026-04-20 18:49:16 | [INFO] | MÓDULO: MonitorNoticias | ACCIÓN: Score: -0.246 | Noticias: 15 | Estado: OK — 15 noticias clasificadas
